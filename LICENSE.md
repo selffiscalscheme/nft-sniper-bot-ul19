@@ -1,4 +1,4 @@
-# 
+# Enhance your NFT trading with AI-powered nft sniper bot | private-RPC-nodes + royalty-calculator, the #1 nft sniper bot. Includes private-RPC-nodes and royalty-calculator for a
 
 
 
